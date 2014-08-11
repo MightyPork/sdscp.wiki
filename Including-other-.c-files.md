@@ -1,4 +1,4 @@
-SDS-C can't do this, but SDSCP of course can, without any problems.
+SDS-C can't do it, so it's been added to SDSCP.
 
 All you have to do is use the `#include` directive:
 
