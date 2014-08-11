@@ -22,7 +22,7 @@ It's done like this:
 #define LOG_C_INCLUDED
 
 // My awesome log utils
-#define log_info(msg...)  echo('[info] ', ## msg)  // this is a variadic macro, btw.
+#define log_info(msg...)  echo('[info] ', ## msg)
 #define log_error(msg...) echo('[error] ', ## msg)
 
 #endif
