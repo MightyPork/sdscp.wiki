@@ -19,6 +19,33 @@ Macros can span multiple lines:
 LONG_MACRO();
 ```
 
+
+## Macro overloading
+
+SDSCP supports macro overloading. Shortly, it means that you can have multiple macros with the same name, as long as their usage looks different.
+
+This may get a bit confusing with variadic macros, so be careful.
+
+```
+#define ADD(a, b)  ((a) + (b))
+#define ADD(a, b, c)  ((a) + (b) + (c))
+#define ADD(a, b, c, d)  ((a) + (b) + (c) + (c))
+```
+
+You can even have together Array-like, Function-like and Constant macro at the same time, if you need it.
+
+Running SDSCP with the `-M` flag reveals that you indeed have defined three different macros:
+
+```none
+  MACRO: add(a, b) .................. ((a) + (b))
+  MACRO: add(a, b, c) ............... ((a) + (b) + (c))
+  MACRO: add(a, b, c, d) ............ ((a) + (b) + (c) + (d))
+```
+
+You can use them all in the same file, SDSCP will try it's best to pick the right one.
+
+# Types of macros
+
 ## Constant macros
 
 You can use `#define <name> <value>` to create constants.
@@ -149,28 +176,3 @@ test() {
 
 However, this **will not work (yet)**, since SDS-C can't handle expression as array index.
 That will be taken care of in some future version of SDSCP.
-
-
-## Macro overloading
-
-SDSCP supports macro overloading. Shortly, it means that you can have multiple macros with the same name, as long as their usage looks different.
-
-This may get a bit confusing with variadic macros, so be careful.
-
-```
-#define ADD(a, b)  ((a) + (b))
-#define ADD(a, b, c)  ((a) + (b) + (c))
-#define ADD(a, b, c, d)  ((a) + (b) + (c) + (c))
-```
-
-You can even have together Array-like, Function-like and Constant macro at the same time, if you need it.
-
-Running SDSCP with the `-M` flag reveals that you indeed have defined three different macros:
-
-```none
-  MACRO: add(a, b) .................. ((a) + (b))
-  MACRO: add(a, b, c) ............... ((a) + (b) + (c))
-  MACRO: add(a, b, c, d) ............ ((a) + (b) + (c) + (d))
-```
-
-You can use them all in the same file, SDSCP will try it's best to pick the right one.
