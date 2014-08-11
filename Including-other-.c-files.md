@@ -2,7 +2,7 @@ SDS-C can't do it, so it's been added to SDSCP.
 
 All you have to do is use the `#include` directive:
 
-```c
+```
 #include "sys.c"
 #include "lib/utils.c"
 ```
@@ -17,7 +17,7 @@ This technique helps to avoid multiple including, include loops and other nasty 
 
 It's done like this:
 
-```c
+```
 #ifndef LOG_C_INCLUDED  // pick some unique name for each file
 #define LOG_C_INCLUDED
 
