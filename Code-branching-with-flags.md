@@ -40,7 +40,7 @@ wash() {
     wash();
     let_dry();
 #else
-    echo("I will not wash anything!")
+    echo("I will not wash anything!");
 #endif
 }
 ```
