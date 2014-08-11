@@ -2,7 +2,7 @@ To run SDSCP, you need **Python 3** installed.
 
 Then simply add `sdscp` into your PATH (or make a symlink in /usr/bin), and it will work just like any other program.
 
-I don't know how to run python scripts on Windows, so if you're on Windows, you'll have to google some help.
+I don't know how to run python scripts on Windows, so if you're on Windows, you'll have to google it.
 
 ## The built-in help
 
