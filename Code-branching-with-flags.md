@@ -28,3 +28,21 @@ echo("Lots of debug info!");
 
 ```
 
+If you define the flag without value, the value will be `1`. You can explicitly set a value to 0, to disable the flag.
+
+For example, in this code, the ELSE branch will be used:
+
+```c
+#define WASH_THE_DISHES 0
+
+wash() {
+#ifdef WASH_THE_DISHES
+    wash();
+    let_dry();
+#else
+    echo("I will not wash anything!")
+#endif
+}
+```
+
+
