@@ -62,7 +62,7 @@ moo = Twice(27 + 41)^2;
 
 Notice how the parentheses in the macro are important - without them, you would get some nonsense.
 
-## Variadic macros
+### Variadic macros
 
 Variadic macros are useful to wrap variadic functions, such as `echo()` or `http_get()`.
 
@@ -163,9 +163,9 @@ This may get a bit confusing with variadic macros, so be careful.
 #define ADD(a, b, c, d)  ((a) + (b) + (c) + (c))
 ```
 
-You can even have together Array-like, Function-like and Constant macro at the same time, if you for some bizzare reason need it.
+You can even have together Array-like, Function-like and Constant macro at the same time, if you need it.
 
-Running SDSCP with the `-m` flag reveals that you indeed have defined three different macros:
+Running SDSCP with the `-M` flag reveals that you indeed have defined three different macros:
 
 ```none
   MACRO: add(a, b) .................. ((a) + (b))
@@ -174,18 +174,3 @@ Running SDSCP with the `-m` flag reveals that you indeed have defined three diff
 ```
 
 You can use them all in the same file, SDSCP will try it's best to pick the right one.
-
-If you're not sure it works right, try running SDSCP with `-rpm`, to see list of macros, code before and after the replacements are done.
-
-
-## Using macros in other macros
-
-Works just fine with SDSCP, unlike in the original SDS-C.
-
-```c
-#define ID = 12345
-#define show_id() echo(ID)
-
-show_id();
-// -> echo(12345);
-```
