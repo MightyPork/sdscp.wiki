@@ -1,5 +1,3 @@
-# SDS-C bugs and issues
-
 Here's a list of some SDS-C bugs and problems.
 
 SDSCP tries to fix as many of them, as possible.
