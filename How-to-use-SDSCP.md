@@ -12,7 +12,8 @@ At the time of writing this, you would get:
 
 ```none
 $ sdscp -h
-usage: sdscp [-h] [-o OUTPUT] [-d] [-v] [-G] [-O] [-M] [-R] [-P] [-T] [-S] source
+usage: sdscp [-h] [-o OUTPUT] [-d] [-v] [-G] [-O] [-M] [-R] [-P] [-T] [-S]
+ source
 
 SDS-C macro preprocessor
 
