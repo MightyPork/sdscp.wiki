@@ -22,10 +22,10 @@ This feature list will grow, as more features are implemented.
 ## Planned features
 
 - More control structures:
-  - Improved `if else` (buggy in SDS-C compiler)
-  - Loops `for`, `while`, `do while`
-  - Switch statement
+  - Improved `if-else` (buggy in SDS-C compiler)
+  - Loops `for`, `while`, `do-while`
+  - `switch` statement
 - Expression as array index (does not work in SDS-C!)
 - Local variables, return values, function arguments
-- Avoiding of the function count limit in SDS-C
+- Avoiding the function count limit in SDS-C
 
