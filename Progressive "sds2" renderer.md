@@ -139,3 +139,4 @@ main()
     echo("1 + 1 = ", add(1, 1));
 }
 ```
+As a side effect of how SDS2 handles functions, you needn't worry about the declaration order. It's OK to call function that's declared later.
