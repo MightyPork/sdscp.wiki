@@ -127,4 +127,4 @@ add(a, b) {
     return a + b;
 }
 ```
-As a side effect of how SDS2 handles functions, you needn't worry about the declaration order. It's OK to call function that's declared later.
+As a side effect of how ASM handles functions, you needn't worry about the declaration order. It's OK to call function that's declared later.
