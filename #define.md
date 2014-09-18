@@ -8,17 +8,19 @@ Macro names can use numbers, letters and underscore, and must not start with a n
 
 ## Multi-line macros
 
-Macros can span multiple lines:
+Macros can span multiple lines - either wrap lines with backslash at the end, or use block:
 
 ```c
-#define LONG_MACRO()  do_something();      \   // <-- backslash wraps a line
-                      more_stuff();        \
-                      almost_done();       \
-                      print("It's done!")      // <-- no semicolon
+#define LONG_MACRO()  {
+    do_something();
+    more_stuff();
+    almost_done();
+    print("It's done!")
+}
+
 // Usage
 LONG_MACRO();
 ```
-
 
 ## Macro overloading
 
@@ -173,6 +175,3 @@ test() {
 	// -> echo(sys[231+((5)-1)]);
 }
 ```
-
-However, this **will not work (yet)**, since SDS-C can't handle expression as array index.
-That will be taken care of in some future version of SDSCP.
