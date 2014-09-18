@@ -14,15 +14,13 @@ SDSCP aims to fix both issues by converting your pretty C-like code into SDS-C (
 - Improved syntax:
   - Function declarations must have parentheses (`foo() {...}`)
   - Strings are in double quotes (`"Hello"`), chars in single (`'c'`)
-- Output code it is properly formatted and cleaned up.
-- The `sys.c` file provides some useful macros to work with the `sys[]` array
-
-## With the "SDS2" renderer, also:
-
 - More control structures:
   - Improved `if-else` (buggy in SDS-C compiler)
   - Loops `for`, `while`, `do-while`, also `break`, `continue`
   - `switch` statement
-- Expression as array index (does not work in SDS-C!)
+- Fixed bugs in SDS-C
+  - Cannot use anything but GOTO in short IF's branches
+  - Buggy interpretation of expressions such as 1 - 4 * 12
+  - Expression can be used as array index
 - Local variables, return values, function arguments
 - Avoiding the function count limit in SDS-C
