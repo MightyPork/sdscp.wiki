@@ -21,15 +21,14 @@ The sds2 renderer takes extra config options using #pragma - see it's dedicated 
 ## Some other possible uses
 
 ```
-#pragma renderer sds2
-
 #pragma author "Jonathan"
 #pragma name "My Cool Project"
 #pragma version "4.2"
 
 #pragma stack_start 400
 #pragma stack_end 512
-#pragma check_stack_bounds false
-#pragma render_comments false  // disable comments inside code
-#pragma header "logo_file.txt"  // custom header logo
+#pragma safe_stack false
+#pragma comments false  // disable comments inside code
+#pragma logo "logo_file.txt"  // custom header logo
 #pragma header false  // disable header
+#pragma indent spaces
