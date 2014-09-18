@@ -1,4 +1,8 @@
-The SDS2 renderer (actually, the mutator) uses SDS-C as "assembler", and compiles your source into it.
+**This page gives some insight into the inner workings of the ASM renderer (and the "M_Grande" mutator it uses). It is not important to know, and not very detailed. If you truly want to see what's going on, feel free to inspect the source code.**
+
+*This info is not 100% accurate and may be outdated.*
+
+The ASM renderer (actually, the mutator) uses SDS-C as "assembler", and compiles your source into it.
 
 The whole program is converted into a single block of instructions that is placed in the `main()` SDS-C function. All calls and jumps are implemented using GOTOs, labels and IFs. The generated source contains some comments to give you better insight and help with debugging.
 
