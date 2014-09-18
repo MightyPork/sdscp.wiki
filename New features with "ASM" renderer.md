@@ -1,8 +1,6 @@
-The "sds2" renderer performs many hardcore transformations to the code to allow richer syntax and more powerful language features.
+The "asm" renderer performs many hardcore transformations to the code to allow richer syntax and more powerful language features.
 
 ## Added features
-
-Things you get by enabling "sds2":
 
 - Stack in `ram[]`
 - Local variables
@@ -15,28 +13,18 @@ Things you get by enabling "sds2":
 - **FOR**, **WHILE**, **DO-WHILE**, **SWITCH**
 - BREAK, CONTINUE
 
-Of course, there are a few bad things about using "sds2":
+Of course, there are a few bad things about using "asm":
 
 - The code is slightly slower (overhead in calls and variable scope)
 - The generated code is complicated and hard to modify manually
 - You must be careful with `ram[]`, to avoid clash with stack.
 
-## How to activate it
+ASM is active by default. You can use "simple" renderer instead using a pragma renderer directive, but it's not very useful.
 
-The `sds2` renderer is activated by placing this into your source:
-
-```
-#pragma renderer sds2
-```
-
-Note that the default value for renderer is `sds`, which is more conservative. If there is no renderer specified in an included file, the active renderer is used.
-
-If two conflicting renderer directives are found, an error is raised.
-
-## Config options for "sds2"
+## Config options for "asm"
 
 ```
-#pragma check_stack_bounds true
+#pragma safe_stack true
 #pragma stack_start 300
 #pragma stack_end 511
 ```
