@@ -1,4 +1,4 @@
-The "asm" renderer performs many hardcore transformations to the code to allow richer syntax and more powerful language features.
+The "asm" renderer performs many significant transformations to the code to allow richer syntax and more powerful language features.
 
 ## Added features
 
