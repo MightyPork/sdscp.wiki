@@ -33,7 +33,7 @@ The stack lives in the `ram[]` array.
 
 ## Details
 
-It's expected that you know C syntax. Sds2 tries to closely follow the syntax, so there are not many surprises.
+It's expected that you know C syntax. ASM tries to closely follow the syntax, so there are not many surprises.
 
 ### Global and local variables
 
@@ -61,7 +61,7 @@ moo_local()
 
 ### Control structures
 
-There are no surprises in this, SDS2 supports all basic C structures:
+There are no surprises in this, ASM supports all basic C structures:
 
 ```c
 // IF
