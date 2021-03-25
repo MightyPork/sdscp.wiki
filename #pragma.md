@@ -14,9 +14,9 @@ Possible values:
 
 - `basic` - just nicely format code and evaluate macros, no post-processing.
 - `sds` - default SDS-C renderer, takes care of many SDS-C quirks and oddities
-- `sds2` - a progressive, hardcore transformation will be applied to the code to allow all the cool stuff SDSCP can do, such as new control structures, passing function arguments, return values etc.
+- `asm` - extensive processing that allows e.g. passing arguments to functions, for loops, etc.
 
-The sds2 renderer takes extra config options using #pragma - see it's dedicated Wiki page.
+The asm renderer takes extra config options using #pragma - see it's dedicated Wiki page.
 
 ## Some other possible uses
 
